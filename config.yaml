@@ -1,0 +1,17 @@
+course: EESC 5630 Hydrology
+run:
+  log_level: INFO
+  title: Hydrology
+paths:
+  data_dir: data
+  outputs:
+    hydrograph: data/hydrograph.png
+input_files:
+  streamflow: streamflow_daily.csv
+  budget: watershed_budget.csv
+  peaks: annual_peaks.csv
+npwgd:
+  query: TDS_BY_STATE
+parameters:
+  flood_return_period_years: 100
+  argrelmin_order: 1

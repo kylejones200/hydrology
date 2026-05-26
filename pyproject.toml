@@ -1,0 +1,16 @@
+[project]
+name = "hydrology"
+version = "0.1.0"
+description = "Hydrograph separation and flood frequency analysis using USGS NPWGD produced-water data"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "scipy>=1.13",
+    "duckdb>=1.1",
+    "usgs-npwgd",
+]
+
+[tool.uv.sources]
+usgs-npwgd = { path = "../usgs-npwgd", editable = true }
